@@ -21,6 +21,7 @@ p{margin:0}a{color:inherit}
 .grad{background:linear-gradient(90deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
 .eyebrow{font:800 15px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:12px;border:1.5px solid var(--line);font:700 17px/1 var(--body);text-decoration:none;cursor:pointer;background:transparent;color:var(--ink);transition:transform .15s,border-color .15s}
+.btn{white-space:nowrap}
 .btn:hover{transform:translateY(-2px);border-color:var(--blue)}
 .btn.solid{background:linear-gradient(90deg,#2f6df0,#3b8cf6);border-color:transparent;color:#fff;box-shadow:0 10px 30px rgba(59,130,246,.35)}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
@@ -51,6 +52,10 @@ header{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.86);backdrop-fi
 .links a:not(.btn):hover{color:var(--ink)}
 .links .btn{min-height:46px;padding:0 22px;font-size:16px}
 @media (max-width:900px){.links a:not(.btn){display:none}}
+.brand span{white-space:nowrap}
+@media (max-width:520px){.nav{min-height:68px;gap:12px}.brand{font-size:18px;gap:8px}.brand svg{width:38px;height:32px}.links .btn{min-height:42px;padding:0 16px;font-size:15px}}
+@media (max-width:520px){.brand{font-size:17px}}
+@media (max-width:359px){.brand b{display:none}}
 </style>
 <header>
   <div class="wrap nav">
