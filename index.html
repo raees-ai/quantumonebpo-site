@@ -117,8 +117,9 @@ header{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.86);backdrop-fi
 </div>
 
 <style>
-#clients{padding:76px 0 72px;background:radial-gradient(700px 260px at 50% 0,rgba(59,130,246,.14),transparent 70%);border-bottom:1px solid var(--line)}
-.chead{display:flex;align-items:center;justify-content:center;gap:28px;padding:0 24px;margin-bottom:40px;text-align:center}
+#clients{padding:84px 0 80px;background:radial-gradient(800px 300px at 50% 0,rgba(59,130,246,.18),transparent 70%),var(--bg);border-bottom:1px solid var(--line)}
+.chead{display:flex;align-items:center;justify-content:center;gap:28px;padding:0 24px;margin-bottom:14px;text-align:center}
+.csub{text-align:center;color:var(--muted);font-size:19px;padding:0 24px;margin-bottom:38px}
 .chead::before,.chead::after{content:"";flex:1;max-width:220px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--blue))}
 .chead::after{background:linear-gradient(90deg,var(--blue),transparent)}
 .chead h2{font-size:clamp(30px,4vw,46px);font-weight:800}
@@ -126,16 +127,19 @@ header{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.86);backdrop-fi
 .slider{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:slide 40s linear infinite}
 .slider:hover .track{animation-play-state:paused}
-.track li{display:flex;align-items:center;gap:14px;margin-right:56px;white-space:nowrap}
-.track img{width:64px;height:64px;border-radius:50%;border:1px solid var(--line);flex:none}
-.track b{font:700 20px/1.2 var(--display);color:var(--ink)}
+.track li{display:flex;align-items:center;gap:16px;margin-right:22px;padding:12px 30px 12px 12px;white-space:nowrap;background:linear-gradient(180deg,#141f3b,#0f1830);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.05);transition:border-color .2s,transform .2s}
+.track li:hover{border-color:var(--blue);transform:translateY(-3px)}
+.track img{width:68px;height:68px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(96,195,255,.45)}
+.track b{font:700 21px/1.2 var(--display);color:var(--ink)}
+.slider{padding:8px 0 14px}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.track{width:auto;flex-wrap:wrap;justify-content:center;row-gap:24px;padding:0 24px}.track li[aria-hidden]{display:none}}
 </style>
 <section id="clients">
   <div class="chead"><h2>Satisfied <span class="grad">Clients</span></h2></div>
+  <p class="csub">Brands that trust Quantum One with their work.</p>
   <div class="slider">
-    <ul class="track"><li><img src="clients/solarflux.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>SolarFlux</b></li><li><img src="clients/zuucart.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>ZuuCart</b></li><li><img src="clients/whispering-pines.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Whispering Pines</b></li><li><img src="clients/goli.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Goli Pharmacy</b></li><li><img src="clients/steel-city.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Steel City</b></li><li><img src="clients/day-nite.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Day Nite Superstore</b></li><li><img src="clients/bronco-vogue.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Bronco Vogue</b></li><li><img src="clients/rdh.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Royal Design House</b></li><li aria-hidden="true"><img src="clients/solarflux.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>SolarFlux</b></li><li aria-hidden="true"><img src="clients/zuucart.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>ZuuCart</b></li><li aria-hidden="true"><img src="clients/whispering-pines.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Whispering Pines</b></li><li aria-hidden="true"><img src="clients/goli.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Goli Pharmacy</b></li><li aria-hidden="true"><img src="clients/steel-city.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Steel City</b></li><li aria-hidden="true"><img src="clients/day-nite.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Day Nite Superstore</b></li><li aria-hidden="true"><img src="clients/bronco-vogue.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Bronco Vogue</b></li><li aria-hidden="true"><img src="clients/rdh.png" alt="" width="64" height="64" loading="eager" decoding="async"><b>Royal Design House</b></li></ul>
+    <ul class="track"><li><img src="clients/solarflux.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>SolarFlux</b></li><li><img src="clients/zuucart.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>ZuuCart</b></li><li><img src="clients/whispering-pines.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Whispering Pines</b></li><li><img src="clients/goli.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Goli Pharmacy</b></li><li><img src="clients/steel-city.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Steel City</b></li><li><img src="clients/day-nite.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Day Nite Superstore</b></li><li><img src="clients/bronco-vogue.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Bronco Vogue</b></li><li><img src="clients/rdh.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Royal Design House</b></li><li aria-hidden="true"><img src="clients/solarflux.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>SolarFlux</b></li><li aria-hidden="true"><img src="clients/zuucart.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>ZuuCart</b></li><li aria-hidden="true"><img src="clients/whispering-pines.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Whispering Pines</b></li><li aria-hidden="true"><img src="clients/goli.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Goli Pharmacy</b></li><li aria-hidden="true"><img src="clients/steel-city.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Steel City</b></li><li aria-hidden="true"><img src="clients/day-nite.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Day Nite Superstore</b></li><li aria-hidden="true"><img src="clients/bronco-vogue.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Bronco Vogue</b></li><li aria-hidden="true"><img src="clients/rdh.png" alt="" width="68" height="68" loading="eager" decoding="async"><b>Royal Design House</b></li></ul>
   </div>
 </section>
 
