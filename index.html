@@ -65,6 +65,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.86);backdrop-fi
     </a>
     <nav class="links" aria-label="Main">
       <a href="#services">Services</a>
+      <a href="#clients">Clients</a>
       <a href="#why">Why us</a>
       <a href="#process">How we work</a>
       <a href="#contact">Contact</a>
@@ -106,6 +107,25 @@ header{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.86);backdrop-fi
     </ul>
   </div>
 </div>
+
+<style>
+#clients{padding:64px 0;border-bottom:1px solid var(--line)}
+#clients .eyebrow{text-align:center;margin-bottom:34px}
+.slider{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:slide 40s linear infinite}
+.slider:hover .track{animation-play-state:paused}
+.track li{display:flex;align-items:center;gap:14px;margin-right:56px;white-space:nowrap}
+.track img{width:64px;height:64px;border-radius:50%;border:1px solid var(--line);flex:none}
+.track b{font:700 20px/1.2 var(--display);color:var(--ink)}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{width:auto;flex-wrap:wrap;justify-content:center;row-gap:24px;padding:0 24px}.track li[aria-hidden]{display:none}}
+</style>
+<section id="clients">
+  <p class="eyebrow">Satisfied clients</p>
+  <div class="slider">
+    <ul class="track"><li><img src="clients/solarflux.png" alt="" width="64" height="64" loading="lazy"><b>SolarFlux</b></li><li><img src="clients/zuucart.png" alt="" width="64" height="64" loading="lazy"><b>ZuuCart</b></li><li><img src="clients/whispering-pines.png" alt="" width="64" height="64" loading="lazy"><b>Whispering Pines Executive Block</b></li><li><img src="clients/goli.png" alt="" width="64" height="64" loading="lazy"><b>Goli Pharmacy</b></li><li><img src="clients/steel-city.png" alt="" width="64" height="64" loading="lazy"><b>Steel City</b></li><li><img src="clients/day-nite.png" alt="" width="64" height="64" loading="lazy"><b>Day Nite Superstore</b></li><li><img src="clients/bronco-vogue.png" alt="" width="64" height="64" loading="lazy"><b>Bronco Vogue</b></li><li><img src="clients/rdh.png" alt="" width="64" height="64" loading="lazy"><b>Royal Design House</b></li><li aria-hidden="true"><img src="clients/solarflux.png" alt="" width="64" height="64" loading="lazy"><b>SolarFlux</b></li><li aria-hidden="true"><img src="clients/zuucart.png" alt="" width="64" height="64" loading="lazy"><b>ZuuCart</b></li><li aria-hidden="true"><img src="clients/whispering-pines.png" alt="" width="64" height="64" loading="lazy"><b>Whispering Pines Executive Block</b></li><li aria-hidden="true"><img src="clients/goli.png" alt="" width="64" height="64" loading="lazy"><b>Goli Pharmacy</b></li><li aria-hidden="true"><img src="clients/steel-city.png" alt="" width="64" height="64" loading="lazy"><b>Steel City</b></li><li aria-hidden="true"><img src="clients/day-nite.png" alt="" width="64" height="64" loading="lazy"><b>Day Nite Superstore</b></li><li aria-hidden="true"><img src="clients/bronco-vogue.png" alt="" width="64" height="64" loading="lazy"><b>Bronco Vogue</b></li><li aria-hidden="true"><img src="clients/rdh.png" alt="" width="64" height="64" loading="lazy"><b>Royal Design House</b></li></ul>
+  </div>
+</section>
 
 <style>
 #services{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -257,7 +277,7 @@ footer{background:#050914;border-top:1px solid var(--line);padding:56px 0 32px}
         <a class="brand" href="#top" aria-label="Quantum One BPO home"><svg aria-hidden="true"><use href="#q-mark"/></svg><span>Quantum One <b>BPO</b></span></a>
         <p>Business process outsourcing and IT services for companies that want reliable teams and room to grow.</p>
       </div>
-      <div><h3>Quick links</h3><ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#process">How we work</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h3>Quick links</h3><ul><li><a href="#services">Services</a></li><li><a href="#clients">Clients</a></li><li><a href="#why">Why us</a></li><li><a href="#process">How we work</a></li><li><a href="#contact">Contact</a></li></ul></div>
       <div><h3>Contact</h3><ul><li><a href="mailto:info@quantumonebpo.com">info@quantumonebpo.com</a></li></ul></div>
     </div>
     <p class="copy">© 2026 Quantum One BPO. All rights reserved.</p>
